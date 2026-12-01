@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e8ceb1">
+<title>REEL rishthey — Glare Click Creative</title>
+<style>
+:root{
+ --cream:#e8ceb1;--cream-light:#f4e4d0;--wine:#4b071c;--wine-dark:#350713;
+ --ink:#321a1b;--muted:#927d70;--paper:#fffdfa;--gold:#d5b64e;--line:#e8ded4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(#e8ceb1dc,#e8ceb1e8),url("assets/background-texture.jpg") center/cover no-repeat;opacity:.8}
+.page{width:min(100%,620px);margin:0 auto;padding:26px 24px 28px;overflow:hidden}
+.hero{text-align:center}
+.logo-wrap{width:min(100%,480px);margin:0 auto 20px;background:#ecd6bb;box-shadow:0 8px 24px #603b2a24}
+.logo-wrap img{display:block;width:100%;height:auto}
+.brand{font:700 10px/1.5 Arial,sans-serif;letter-spacing:.38em;color:#583b32;margin:0 0 28px}
+.tagline{font-style:italic;font-size:clamp(17px,3.8vw,22px);line-height:1.25;margin:0 auto 38px;max-width:390px;color:#3d2525}
+.eyebrow{text-align:center;font:700 9px Arial,sans-serif;letter-spacing:.38em;color:#72584d;margin:0 0 12px}
+h1{text-align:center;font-size:clamp(25px,5vw,34px);font-weight:500;line-height:1.02;margin:0 0 36px;color:#382021}
+h1 em{display:block;font-weight:400}
+.packages{display:grid;gap:16px}
+.card{border-radius:24px;background:var(--paper);padding:20px 18px 19px;box-shadow:0 8px 18px #603b2a1b;position:relative}
+.card.premium{background:linear-gradient(145deg,#570d24,#3e0718);color:#fff8f2}
+.card-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+.kicker{font:700 8px Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#9b8174}
+.premium .kicker{color:#d6b7a7}
+.pill{font:700 7px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;border-radius:30px;padding:5px 8px;background:#f5ece4;color:#6d4a40;white-space:nowrap}
+.premium .pill{background:var(--gold);color:#39200d}
+h2{font-size:clamp(18px,4vw,23px);line-height:1.02;margin:0 0 12px;font-weight:700;max-width:85%}
+.price-row{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid #e8dfd8;border-radius:16px;padding:9px 12px;margin:0 0 14px;box-shadow:0 4px 10px #4a1a1a12;color:var(--wine)}
+.price{font:800 clamp(22px,5vw,29px) Arial,sans-serif;letter-spacing:-.06em}
+.price-note{text-align:right;font:700 7px/1.5 Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#806d66}
+.price-note span{display:block;font-weight:400;color:#a99a90}
+.features{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+.features li{display:flex;align-items:center;gap:9px;font:500 11px/1.35 Arial,sans-serif;color:inherit}
+.check{flex:0 0 16px;width:16px;height:16px;border-radius:50%;display:grid;place-items:center;background:var(--wine);color:white;font:700 10px Arial}
+.premium .check{background:#fff;color:var(--wine)}
+.ribbon{margin-top:13px;display:inline-block;border-radius:20px;padding:6px 10px;background:#6a2438;color:#f4d67a;font:700 7px Arial,sans-serif;letter-spacing:.2em}
+.flagship{padding-bottom:17px}
+.flagship .price-row{margin-bottom:13px}
+.promise{display:flex;align-items:center;gap:9px;background:#f4e8dc;border-radius:12px;padding:9px 10px;margin-top:14px;color:#5a292a;font:italic 10px/1.35 Georgia,serif}
+.promise b{display:grid;place-items:center;width:20px;height:20px;flex:0 0 20px;border-radius:50%;background:var(--wine);color:#fff;font:700 12px Arial}
+.reserve{margin:28px 0 12px;text-align:center;font:700 8px Arial,sans-serif;letter-spacing:.35em;color:#765c50}
+.contacts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.contact{display:block;text-decoration:none;color:var(--ink);background:#fffdfa;border-radius:16px;padding:12px 13px;min-width:0}
+.contact:first-child{background:#ead4b8;border:1px solid #f6e7d4}
+.contact small{display:block;font:700 7px Arial,sans-serif;letter-spacing:.2em;color:#94796d;margin-bottom:5px}
+.contact strong{display:block;font-size:14px;line-height:1.1;margin-bottom:5px}
+.contact span{font:11px Arial,sans-serif;letter-spacing:.03em}
+.footer{text-align:center;margin:28px 0 0;font:700 8px Arial,sans-serif;letter-spacing:.36em;color:#9b7f70}
+a:focus-visible{outline:3px solid #b48d37;outline-offset:3px}
+@media(min-width:700px){.page{padding-top:38px;padding-bottom:40px}.logo-wrap{width:430px}.card{padding:24px 24px 22px;border-radius:28px}.features li{font-size:13px}.contact{padding:15px 17px}}
+@media(max-width:360px){.page{padding:16px 15px 22px}.card{padding:17px 14px;border-radius:20px}.card-head{margin-bottom:9px}.pill{font-size:6px;padding:5px 6px}.contacts{gap:7px}.contact{padding:10px 9px}.contact strong{font-size:12px}}
+</style>
+</head>
+<body>
+<main class="page">
+ <header class="hero">
+  <div class="logo-wrap"><img src="assets/reel-logo.jpg" alt="REEL rishthey logo by Glare Click"></div>
+  <p class="brand">BY GLARE CLICK CREATIVE</p>
+  <p class="tagline">“Every rishta has a story worth<br>keeping forever.”</p>
+  <p class="eyebrow">WEDDING CONTENT MENU</p>
+  <h1>Choose How You Want <em>Your Story Told</em></h1>
+ </header>
+
+ <section class="packages" aria-label="Wedding content packages">
+  <article class="card">
+   <div class="card-head"><span class="kicker">ESSENTIAL · REGULAR</span><span class="pill">2 INCLUSIONS</span></div>
+   <h2>Regular Reel Package</h2>
+   <div class="price-row"><span class="price">₹25,000</span><span class="price-note">STARTING<span>PER WEDDING</span></span></div>
+   <ul class="features">
+    <li><span class="check">✓</span>10 Full Edit Reel</li>
+    <li><span class="check">✓</span>Same Day Edit</li>
+   </ul>
+  </article>
+
+  <article class="card premium">
+   <div class="card-head"><span class="kicker">SIGNATURE · PREMIUM</span><span class="pill">MOST BOOKED</span></div>
+   <h2>Premium Reel<br>Package</h2>
+   <div class="price-row"><span class="price">₹30,000</span><span class="price-note">MOST LOVED<span>BEST VALUE</span></span></div>
+   <ul class="features">
+    <li><span class="check">✓</span>With Cinematic Reel</li>
+    <li><span class="check">✓</span>With 2 Videographers</li>
+    <li><span class="check">✓</span>15 Reel Full Edit</li>
+   </ul>
+   <div class="ribbon">✦ CINEMATIC · EDITORIAL · 2 SHOOTERS</div>
+  </article>
+
+  <article class="card flagship">
+   <div class="card-head"><span class="kicker">FLAGSHIP EXPERIENCE</span><span class="pill">LUXURY</span></div>
+   <h2>Your Wedding Content<br>Creator Page</h2>
+   <div class="price-row"><span class="price">₹40,000</span><span class="price-note">COMPLETE<span>LEGACY</span></span></div>
+   <ul class="features">
+    <li><span class="check">✓</span>Unlimited Reel</li>
+    <li><span class="check">✓</span>Your Official Social Media Page</li>
+    <li><span class="check">✓</span>Live Page Handle Posting Stories &amp; BTS</li>
+    <li><span class="check">✓</span>Your Happy Moments</li>
+    <li><span class="check">✓</span>2 Videographers</li>
+   </ul>
+   <div class="promise"><b>✦</b>We manage your wedding’s live story — you live the moment.</div>
+  </article>
+ </section>
+
+ <p class="reserve">RESERVE YOUR DATE</p>
+ <section class="contacts" aria-label="Booking contacts">
+  <a class="contact" href="tel:9624277359">
+   <small>CREATIVE DIRECTOR</small><strong>Yash Vaghela</strong><span>96242 77359</span>
+  </a>
+  <a class="contact" href="tel:9327667138">
+   <small>LEAD ARTIST</small><strong>Suraj Pal</strong><span>93276 67138</span>
+  </a>
+ </section>
+ <footer class="footer">REEL RISHTHEY · BY GLARE CLICK</footer>
+</main>
+</body>
+</html>
