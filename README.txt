@@ -1,8 +1,8 @@
-REEL RISHTHEY — SCROLLING WEBSITE
+REEL RISHTHEY — EXACT PDF-LOOK WEBSITE
 
-Open index.html in a browser. Keep the assets folder alongside it.
-Upload index.html and the assets folder to the ROOT of your GitHub repository.
-GitHub Pages should be configured to deploy from main / (root).
+This site stacks high-resolution renders of the supplied 3-page PDF in original order.
+It scrolls vertically and scales to mobile/desktop width while preserving the PDF appearance.
+The two booking contact cards on page 3 are clickable telephone links.
 
-This is a responsive, vertically scrolling HTML/CSS recreation of the supplied screenshot.
-Package prices and visible wording follow the screenshot. Contact phone cards are clickable.
+GitHub Pages: extract ZIP, upload index.html and the entire assets folder to repository root,
+then commit. Keep assets beside index.html.
