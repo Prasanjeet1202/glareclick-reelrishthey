@@ -1,8 +1,18 @@
-REEL RISHTHEY — EXACT PDF-LOOK WEBSITE
+REEL RISHTHEY — HIGH-QUALITY SCROLLING WEBSITE
 
-This site stacks high-resolution renders of the supplied 3-page PDF in original order.
-It scrolls vertically and scales to mobile/desktop width while preserving the PDF appearance.
-The two booking contact cards on page 3 are clickable telephone links.
+This website uses the four high-resolution screenshots supplied by the user, in the same
+sequence, at their original 1080px source width. The images scale down responsively and are
+not enlarged beyond 900px on desktop to help preserve sharpness.
 
-GitHub Pages: extract ZIP, upload index.html and the entire assets folder to repository root,
-then commit. Keep assets beside index.html.
+The website is a vertically scrolling page. The two contact cards in the final image are
+clickable telephone links:
+- Yash Vaghela: +91 96242 77359
+- Suraj Pal: +91 93276 67138
+
+GITHUB PAGES UPLOAD
+1. Extract this ZIP.
+2. Upload index.html and the complete assets folder into the ROOT of your GitHub repository.
+3. Commit changes.
+4. Keep the assets folder beside index.html.
+
+If replacing an existing site, replace the old index.html and old assets folder together.
